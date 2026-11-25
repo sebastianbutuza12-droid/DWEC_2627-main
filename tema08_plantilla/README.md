@@ -37,13 +37,13 @@ Al enviar por GET, los campos con `name` aparecen en la consulta de la URL y la 
 
 ![Los errores debajo de cada campo](capturas/d-ej4-errores.png)
 
-[Al menos cuatro errores distintos y de dónde sale cada mensaje.]
+Los mensajes de nombre, modalidad, taller y condiciones salen de `OBLIGATORIOS` porque esos campos están vacíos. El error del teléfono sale de su `title`, ya que el valor no cumple el `pattern` de nueve cifras.
 
 ### e) Ejercicios 5 y 6: eventos y resumen
 
 <img src="capturas/e-ej5-ej6.png" alt="El contador, el nivel, los correos que no coinciden y el resumen" width="600">
 
-[El contador y el nivel después de escribir, el error de los correos y el resumen de FormData.]
+El contador refleja los caracteres escritos y el nivel está en 8. También se ve el error de los correos distintos y el resumen de FormData, que explica que «Repite el correo» no aparece porque no tiene `name`; otros campos obligatorios quedaron vacíos en esta prueba.
 
 ## Reflexión
 
