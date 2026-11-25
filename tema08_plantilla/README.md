@@ -1,6 +1,6 @@
 # Tarea 8 · Formulario de inscripción
 
-**Autor:** [Tu nombre y apellidos] · Desarrollo Web en Entorno Cliente (DWEC) · 2.º DAW · Curso 2026-27
+**Autor:** Eduard Sebastian Butuza · Desarrollo Web en Entorno Cliente (DWEC) · 2.º DAW · Curso 2026-27
 
 > **Plantilla de la tarea 8.** Cómo usarla:
 >
@@ -19,19 +19,19 @@
 
 <img src="capturas/a-pagina.png" alt="El formulario vacío con mi nombre en la navbar" width="600">
 
-[Tu nombre y el formulario completo, con sus dos fieldset.]
+La página recién cargada muestra mi nombre y el formulario completo, con los apartados «Tus datos» y «Tu inscripción».
 
 ### b) Ejercicio 2: el mensaje del navegador
 
 <img src="capturas/b-ej2-navegador.png" alt="El mensaje del navegador sobre un campo" width="600">
 
-[Qué campo falla y qué dice el navegador. Qué pasó al quitar un required desde F12 y por qué hay que validar también en el servidor.]
+Con el campo «Nombre y apellidos» vacío, el navegador muestra «Completa este campo». Si se quita `required` desde F12, el navegador deja pasar ese campo; el servidor debe validar los datos de nuevo porque la validación del cliente se puede modificar.
 
 ### c) Ejercicio 3: lo que llega por GET
 
 <img src="capturas/c-ej3-recibido.png" alt="recibido.html con los datos en la URL y en una tabla" width="600">
 
-[Con la barra de direcciones a la vista. Qué viaja en la URL, qué campo no llega y por qué nunca mandarías una contraseña por GET.]
+Al enviar por GET, los campos con `name` aparecen en la consulta de la URL y la tabla los presenta por campo. «Repite el correo» no llega porque ese control no tiene `name`; nunca enviaría una contraseña por GET porque quedaría expuesta en la URL y el historial del navegador.
 
 ### d) Ejercicio 4: los errores, junto a cada campo
 
